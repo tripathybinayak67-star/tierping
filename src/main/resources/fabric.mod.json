@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "tierping",
+  "version": "${version}",
+  "name": "TierPing",
+  "description": "Shows MCTiers / Subtiers PvP ranks and live ping next to player nametags.",
+  "authors": [
+    "TierPing Contributors"
+  ],
+  "contact": {
+    "sources": "https://modrinth.com"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.tierping.TierPingClient"
+    ]
+  },
+  "mixins": [
+    "tierping.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": ">=26.1 <=26.4",
+    "java": ">=25"
+  }
+}
